@@ -1,0 +1,8 @@
+.homePage{
+  border-top: 6px solid #22c55d;
+  display: flex;
+}
+
+.title{
+  color: #166534;
+}
