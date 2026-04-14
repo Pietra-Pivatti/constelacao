@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+
+
+.Inicio{
+  display: flex;
+}
+
+.Inicio p {
+  display: flex;
+  color: #9D4EDD;
+  font-family: "Jacques Francois", serif;
+  font-size: 40px;
+  margin: 90px;
+  align-items: center;
+}
+
+.imagem{
+  display: flex;
+  height: 500px;
+  width: 500px;
+  justify-content: right;
+  margin-right: 100px;
+}
+
+.linhaH{
+  border: 0;
+  border-top: 3px solid #C67DFF; /* Cor e espessura */
+  margin: 50px 0; /* Espaçamento */
+}
+
+.Cards h1 {
+  margin: 0 0 16px;
+  font-size: 4rem;
+  text-align: center;
+  font-family: "Jim Nightshade", cursive;
+  color: #9D4EDD;
+}
+
+.organizacao {
+  display: flex;
+}

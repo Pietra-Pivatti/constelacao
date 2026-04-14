@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Jaini+Purva&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+
+
+.tabs-header button {
+  font-size: 40px;
+  font-family: "Jaini Purva", system-ui;
+  background-color: rgb(140, 33, 190);
+  color: rgb(235, 144, 255);  
+  border: 2px solid violet;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 10px 10px;
+  transition: transform 0.3s ease;
+}
+
+.tabs-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+.tabs-header button:hover {
+  transform: scale(1.1);
+  background-color: rgb(57, 15, 76);
+  color: rgb(235, 169, 250);  
+  border: 2px solid violet;
+}
+
+.conteudo p {
+  color: #9D4EDD;
+  font-family: "Jacques Francois", serif;
+  font-size: 50px;
+  text-align: center;
+}
+
+
+.tabs-card {
+  margin: 50px;
+}
